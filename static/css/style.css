@@ -1,7 +1,7 @@
 :root{--bg:#fdfaf4;--surface:#fffdf8;--ink:#211a13;--muted:#73665a;--line:#e8dccb;--accent:#bc4a12;--accent-ink:#fff8f0;--max:42rem}
 @media (prefers-color-scheme:dark){:root{--bg:#161009;--surface:#1e150c;--ink:#f0e6d8;--muted:#b3a28c;--line:#37291a;--accent:#f59a44;--accent-ink:#1d1206}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:1.06rem/1.7 Georgia,'Iowan Old Style',serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.06rem/1.85 Georgia,'Iowan Old Style',serif}
 ::selection{background:var(--accent);color:var(--accent-ink)}
 a{color:var(--accent)}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 1.1rem}
@@ -22,7 +22,7 @@ h2{font-family:'Playfair Display',Georgia,serif;font-size:1.4rem;margin:2rem 0 .
 .chapter-list{list-style:none;padding:0;margin:0}
 .chapter-list li{display:flex;justify-content:space-between;gap:1rem;padding:.65rem 0;border-bottom:1px solid var(--line)}
 .chapter-list a{text-decoration:none;color:var(--ink)} .chapter-list a:hover{color:var(--accent)}
-.prose p{margin:0 0 1.15em} .prose blockquote{margin:1.4em 0;padding:.2em 0 .2em 1em;border-left:3px solid var(--accent);color:var(--muted)}
+.prose p{margin:0 0 1.45em} .prose blockquote{margin:1.4em 0;padding:.2em 0 .2em 1em;border-left:3px solid var(--accent);color:var(--muted)}
 .prose hr.scene{border:0;text-align:center;margin:1.8em 0}.prose hr.scene::after{content:"· · ·";color:var(--accent);letter-spacing:.4em}
 #progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0}
 .reader-nav{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;border-top:1px solid var(--line);padding-top:1rem}
