@@ -2,7 +2,7 @@
 {{ if eq .Section "chapters" }}
 <div class="toolbar"><button type="button" onclick="toggleTextSize()">A+ Text size</button></div>
 {{ end }}
-<article class="prose">
+<article class="prose{{ if eq .Section "chapters" }} chapter{{ end }}">
   <h1>{{ .Title }}</h1>
   {{ if eq .Section "chapters" }}<p class="muted small">{{ .Date.Format "January 2, 2006" }} · {{ .WordCount }} words</p>{{ end }}
   {{ .Content }}

@@ -1,4 +1,4 @@
-:root{--bg:#fdfaf4;--surface:#fffdf8;--ink:#211a13;--muted:#73665a;--line:#e8dccb;--accent:#bc4a12;--accent-ink:#fff8f0;--max:45rem}
+:root{--bg:#fdfaf4;--surface:#fffdf8;--ink:#211a13;--muted:#73665a;--line:#e8dccb;--accent:#bc4a12;--accent-ink:#fff8f0;--max:42rem}
 @media (prefers-color-scheme:dark){:root{--bg:#161009;--surface:#1e150c;--ink:#f0e6d8;--muted:#b3a28c;--line:#37291a;--accent:#f59a44;--accent-ink:#1d1206}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:1.06rem/1.85 Georgia,'Iowan Old Style',serif}
@@ -11,9 +11,9 @@ header.site .wrap{display:flex;justify-content:space-between;align-items:baselin
 .brand:hover{color:var(--accent)}
 nav a{margin-left:1rem;color:var(--muted);text-decoration:none;font-size:.95rem}
 nav a:hover{color:var(--accent)}
-main{padding:2.75rem 0 3.5rem}
+main{padding:2rem 0 3rem}
 h1{font-family:'Playfair Display',Georgia,serif;font-size:2.1rem;line-height:1.2;margin:.2rem 0 .6rem}
-h2{font-family:'Playfair Display',Georgia,serif;font-size:1.4rem;margin:2.75rem 0 .8rem}
+h2{font-family:'Playfair Display',Georgia,serif;font-size:1.4rem;margin:2rem 0 .6rem}
 .muted{color:var(--muted)} .small{font-size:.92rem}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1rem 1.2rem;margin:1rem 0}
 .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:.55rem 1rem;border-radius:8px;text-decoration:none;font-size:.98rem}
@@ -33,6 +33,6 @@ footer.site{border-top:1px solid var(--line);padding:1.2rem 0 2rem;color:var(--m
 .toolbar button{font:inherit;font-size:.9rem;padding:.25rem .6rem;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--ink);cursor:pointer}
 .toolbar button:hover{border-color:var(--accent);color:var(--accent)}
 body.large{font-size:1.2rem}
-.prose ul{margin:0 0 1.45em;padding-left:1.3em}
-.prose li{margin:0 0 .7em}
-.prose li::marker{color:var(--accent)}
+.chapter p{text-indent:1.5em;margin:0 0 .35em}
+.chapter p:first-of-type{text-indent:0}
+.chapter hr.scene + p{text-indent:0}
