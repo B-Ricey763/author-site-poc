@@ -7,3 +7,11 @@ Michael Saenz is a fantasy author based in Atlanta, Georgia. He graduated from t
 ## Chapter Schedule
 
 The current plan is to release my first novel, *The Weight of Vengeance*, through weekly chapter updates. Each Sunday two new chapters will be released on the website.
+
+Newsletter subscribers will receive an email every time a new chapter drops!
+Be sure to follow my other socials (YouTube, TikTok, etc.) to receive further updates on lore and workflow!
+
+## Socials
+
+- YouTube: [link here]
+- TikTok: [link here]
