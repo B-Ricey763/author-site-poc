@@ -13,7 +13,7 @@ title = "Tales from Fountain"                # <-- the author's name
   newsletterNote = "Get new chapters by email. No spam, unsubscribe any time."
   # When the author picks an email service (Buttondown, ConvertKit, ...),
   # paste its signup-form address here and the home-page form will use it.
-  newsletterAction = ""
+  newsletterAction = "https://buttondown.com/api/emails/embed-subscribe/talesfromfountain"
 
 [[menus.main]]
   name = "Read the book"
