@@ -23,7 +23,3 @@ title = "Tales from Fountain"                # <-- the author's name
   name = "About"
   url = "/about/"
   weight = 2
-[[menus.main]]
-  name = "RSS"
-  url = "/index.xml"
-  weight = 3
