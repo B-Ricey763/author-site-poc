@@ -11,7 +11,7 @@ header.site .wrap{display:flex;justify-content:space-between;align-items:baselin
 .brand:hover{color:var(--accent)}
 nav a{margin-left:1rem;color:var(--muted);text-decoration:none;font-size:.95rem}
 nav a:hover{color:var(--accent)}
-main{padding:2rem 0 3rem}
+main{padding:3.25rem 0 3rem}
 h1{font-family:'Playfair Display',Georgia,serif;font-size:2.1rem;line-height:1.2;margin:.2rem 0 .6rem}
 h2{font-family:'Playfair Display',Georgia,serif;font-size:1.4rem;margin:2rem 0 .6rem}
 .muted{color:var(--muted)} .small{font-size:.92rem}
