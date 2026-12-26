@@ -7,7 +7,7 @@ title = "Tales from Fountain"                # <-- the author's name
 [params]
   authorName = "Tales from Fountain"
   authorTagline = "Fantasy, published one chapter at a time."
-  bookTitle = "The Abyss"
+  bookTitle = "The Weight of Vengeance"
   bookSubtitle = "by Michael Saenz"
   releaseCadence = "New chapters every Sunday"
   newsletterNote = "Receive updates via email for chapter and lore drops!"
@@ -16,10 +16,14 @@ title = "Tales from Fountain"                # <-- the author's name
   newsletterAction = "https://buttondown.com/api/emails/embed-subscribe/talesfromfountain"
 
 [[menus.main]]
-  name = "Read the book"
+  name = "Weight of Vengeance"
   url = "/weight-of-vengeance/"
   weight = 1
 [[menus.main]]
+  name = "The Abyss"
+  url = "/the-abyss/"
+  weight = 2
+[[menus.main]]
   name = "About"
   url = "/about/"
-  weight = 2
+  weight = 3
