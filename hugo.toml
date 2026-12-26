@@ -10,7 +10,7 @@ title = "Tales from Fountain"                # <-- the author's name
   bookTitle = "The Abyss"
   bookSubtitle = "by Michael Saenz"
   releaseCadence = "New chapters every Sunday"
-  newsletterNote = "Receive updates by email for chapter and lore drops!"
+  newsletterNote = "Receive updates via email for chapter and lore drops!"
   # When the author picks an email service (Buttondown, ConvertKit, ...),
   # paste its signup-form address here and the home-page form will use it.
   newsletterAction = "https://buttondown.com/api/emails/embed-subscribe/talesfromfountain"
