@@ -17,7 +17,7 @@ title = "Tales from Fountain"                # <-- the author's name
 
 [[menus.main]]
   name = "Read the book"
-  url = "/chapters/"
+  url = "/weight-of-vengeance/"
   weight = 1
 [[menus.main]]
   name = "About"

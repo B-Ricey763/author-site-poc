@@ -1,14 +1,14 @@
 {{ define "main" }}
-{{ if eq .Section "chapters" }}
+{{ if in (slice "weight-of-vengeance" "the-abyss") .Section }}
 <div class="toolbar"><button type="button" onclick="toggleTextSize()">A+ Text size</button></div>
 {{ end }}
-<article class="prose{{ if eq .Section "chapters" }} chapter{{ end }}">
+<article class="prose{{ if in (slice "weight-of-vengeance" "the-abyss") .Section }} chapter{{ end }}">
   <h1>{{ .Title }}</h1>
-  {{ if eq .Section "chapters" }}<p class="muted small">{{ .Date.Format "January 2, 2006" }} · {{ .WordCount }} words</p>{{ end }}
+  {{ if in (slice "weight-of-vengeance" "the-abyss") .Section }}<p class="muted small">{{ .Date.Format "January 2, 2006" }} · {{ .WordCount }} words</p>{{ end }}
   {{ .Content }}
 </article>
-{{ if eq .Section "chapters" }}
-{{ $pages := sort (where .Site.RegularPages "Section" "chapters") "Weight" }}
+{{ if in (slice "weight-of-vengeance" "the-abyss") .Section }}
+{{ $pages := sort (where .Site.RegularPages "Section" .Section) "Weight" }}
 {{ $prev := false }}{{ $next := false }}
 {{ range $i, $p := $pages }}
   {{ if eq $p.RelPermalink $.RelPermalink }}

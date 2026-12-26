@@ -1,12 +1,12 @@
 {{ define "main" }}
-{{ $chapters := where .Site.RegularPages "Section" "chapters" }}
+{{ $chapters := where .Site.RegularPages "Section" "weight-of-vengeance" }}
 {{ $chapters = sort $chapters "Weight" }}
 <p class="muted small">{{ .Site.Params.releaseCadence }}</p>
 <h1>{{ .Site.Params.bookTitle }}</h1>
 <p class="muted">{{ .Site.Params.bookSubtitle }}</p>
 <div class="prose">{{ .Content }}</div>
 {{ with index $chapters 0 }}<p><a class="btn" href="{{ .RelPermalink }}">Start at Chapter 1</a>
-<a class="btn secondary" href="{{ with .Site.GetPage "/chapters" }}{{ .RelPermalink }}{{ end }}">All chapters</a></p>{{ end }}
+<a class="btn secondary" href="{{ with .Site.GetPage "/weight-of-vengeance" }}{{ .RelPermalink }}{{ end }}">All chapters</a></p>{{ end }}
 
 {{ with index $chapters (sub (len $chapters) 1) }}
 <h2>Latest chapter</h2>
