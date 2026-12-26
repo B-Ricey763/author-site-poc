@@ -24,6 +24,10 @@ title = "Tales from Fountain"                # <-- the author's name
   url = "/the-abyss/"
   weight = 2
 [[menus.main]]
+  name = "Lore"
+  url = "/lore/"
+  weight = 3
+[[menus.main]]
   name = "About"
   url = "/about/"
-  weight = 3
+  weight = 4
