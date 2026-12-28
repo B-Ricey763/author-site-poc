@@ -12,14 +12,14 @@
   <link rel="stylesheet" href="{{ "css/style.css" | relURL }}?v=3">
 </head>
 <body>
-{{ if eq .Section "chapters" }}{{ if .IsPage }}<div id="progress"></div>{{ end }}{{ end }}
+{{ if and (in (slice "weight-of-vengeance" "the-abyss" "lore") .Section) .IsPage }}<div id="progress"></div>{{ end }}
 <header class="site"><div class="wrap">
   <a class="brand" href="{{ .Site.Home.RelPermalink }}">{{ .Site.Params.authorName }}</a>
   <nav>{{ range .Site.Menus.main }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}</nav>
 </div></header>
 <main class="wrap">{{ block "main" . }}{{ end }}</main>
 <footer class="site"><div class="wrap">© {{ now.Year }} {{ .Site.Params.authorName }}</div></footer>
-{{ if and (eq .Section "chapters") .IsPage }}
+{{ if and (in (slice "weight-of-vengeance" "the-abyss" "lore") .Section) .IsPage }}
 <script>
 addEventListener("scroll",function(){var h=document.documentElement,p=h.scrollTop/((h.scrollHeight-h.clientHeight)||1);document.getElementById("progress").style.width=(p*100)+"%"},{passive:true});
 function toggleTextSize(){document.body.classList.toggle("large");}
