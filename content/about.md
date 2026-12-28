@@ -19,5 +19,5 @@ Fountain is a character-driven, political fantasy with a magic system built arou
 
 ## Socials
 
-- YouTube: [link here]
-- TikTok: [link here]
+- YouTube: [@TalesfromFountain](https://www.youtube.com/@TalesfromFountain)
+- TikTok: [@mfauthor4](https://www.tiktok.com/@mfauthor4)
