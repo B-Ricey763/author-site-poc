@@ -6,7 +6,7 @@ Michael Saenz is a fantasy author based in Atlanta, Georgia. He graduated from t
 
 ## About the Series
 
-- A character-driven, political fantasy with a magic system built around both the human subconscious and anatomy, with multiple PoVs and themes centering on ethical science, civic morality, and the struggle to find purpose in a broken world.
+Fountain is a character-driven, political fantasy with a magic system built around both the human subconscious and anatomy, with multiple PoVs and themes centering on ethical science, civic morality, and the struggle to find purpose in a broken world.
 - I am also working on a second novel, *The Abyss*, which will release once *The Weight of Vengeance* is fully published on this website. Both act as prequels to the main series that give some backstory to PoV characters that I plan on introducing later in the first book!
 - The Fountain Trilogy will be the main series, which will hopefully be traditionally published in a few years.
 
