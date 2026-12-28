@@ -18,7 +18,7 @@
 {{ end }}
 <nav class="reader-nav">
   <span>{{ with $prev }}<a href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ else }}<a href="{{ "/chapters/" | relURL }}">← Contents</a>{{ end }}</span>
-  <span>{{ with $next }}<a href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ else }}<span class="muted">That's the latest chapter. <a href="{{ .Site.Home.RelPermalink }}#follow">Get the next one by email →</a></span>{{ end }}</span>
+  <span>{{ with $next }}<a href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}</span>
 </nav>
 <div class="card" style="margin-top:2rem">
   <strong>Enjoying the book?</strong>
