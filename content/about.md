@@ -2,6 +2,8 @@
 title: "About the author"
 ---
 
+![Michael Saenz](/images/michael-saenz.jpg)
+
 Michael Saenz is a fantasy author based in Atlanta, Georgia. He graduated from the Georgia Institute of Technology in 2026 with a Bachelor of Science in Biology. He is the author of *The Weight of Vengeance*, the first installment in the Fountain Series, which is currently being serialized on this website. New chapters every Sunday!
 
 ## About the Series
