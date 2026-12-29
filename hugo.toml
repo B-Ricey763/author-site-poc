@@ -1,6 +1,6 @@
 # Site settings — the author only ever needs to touch this file
 # (and the Markdown files in content/). Everything here is a placeholder.
-baseURL = "https://example.org/"   # <-- replace with the real site address when it goes live
+baseURL = "https://talesfromfountain.com/"   # <-- replace with the real site address when it goes live
 locale = "en-us"
 title = "Tales from Fountain"                # <-- the author's name
 
