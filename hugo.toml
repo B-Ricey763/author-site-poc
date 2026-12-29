@@ -31,3 +31,6 @@ title = "Tales from Fountain"                # <-- the author's name
   name = "About"
   url = "/about/"
   weight = 4
+
+[markup.goldmark.renderer]
+  unsafe = true
