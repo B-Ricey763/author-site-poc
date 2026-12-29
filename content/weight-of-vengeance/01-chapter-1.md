@@ -8,7 +8,7 @@ draft: false
 
 Life is the intermingling of souls. No two souls can interact without change occurring. It is neither random nor chaotic. It is the infinite and invisible motions that drive everything to the end goal. Each collision of the soul marks a new motion, each motion marks a change, the change is measured in man, and man changes the world. This is the way of Fountain. Two such souls neared their collision on a bloody evening. The first soul was named Ravek. He was a Vengeance.
 
-Ravek knelt on dry grass as his eyes surveyed the land ahead of him. Dead grass and rocky dirt rose in tawny cascades that built toward a tall peak. The hills of Gebet held many dangers even to the most cautious of travelers. Bandits lurked here. A dry wind bit at his face, blowing a speck of dust into his right eye. He rubbed the annoyance away and focused on the path.
+Ravek knelt on dry grass as his eyes surveyed the land. Tawny cascades of dirt and shrubbery rose ahead of him, building towards a mountain that lorded over the dead terrain. The hills of Gebet held many dangers even to the most cautious of travelers. A dry wind bit at his face, blowing a speck of dust into his right eye. He rubbed the annoyance away and focused on the path.
 
 An imprint lay in the dirt, too small for even the keenest eyes to see. Ravek would have likely missed it too, if it weren’t for the bare, bright orange specks that surrounded the track. A foot, a human foot, left it. The way the heel hardly dragged indicated speed. They had seen him. He looked back on the plains below, where rough hill-topped land became a flat savanna. They likely spotted him from miles away, the same way he had spotted the caravan a few hours ago.
 
