@@ -10,14 +10,13 @@
 <h2>Latest chapter</h2>
 <div class="card">
   <strong>{{ .Title }}</strong>
-  <p class="small muted" style="margin:.3rem 0">{{ .Date.Format "Jan 2, 2006" }} · {{ .WordCount }} words</p>
   <a class="btn" href="{{ .RelPermalink }}">Read it now</a>
 </div>
 {{ end }}
 
 <h2>All chapters</h2>
 <ul class="chapter-list">
-{{ range $chapters }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a><span class="muted small">{{ .Date.Format "Jan 2, 2006" }} · {{ .WordCount }} words</span></li>{{ end }}
+{{ range $chapters }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
 </ul>
 
 <h2 id="follow">Follow along</h2>
