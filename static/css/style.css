@@ -47,3 +47,6 @@ body.large{font-size:1.2rem}
 
 .divided{padding:0 0 2.2rem;margin:0 0 2.2rem;border-bottom:1px solid var(--line)}
 .readmore[open] summary{display:none}
+
+.divided{border-bottom:0;border-left:3px solid var(--accent);padding:0 0 .4rem 1.4rem;margin:0 0 1rem}
+.ornament{text-align:center;color:var(--accent);letter-spacing:.5em;margin:1.6rem 0 2.2rem;font-size:1.1rem}

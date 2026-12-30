@@ -1,7 +1,7 @@
 {{ define "main" }}
 {{ $chapters := where .Site.RegularPages "Section" "weight-of-vengeance" }}
 {{ $chapters = sort $chapters "Weight" }}
-<section class="divided"><h1 style="font-size:2.7rem">Fountain</h1>
+<section class="divided"><h1 style="font-size:3.2rem">Fountain</h1>
 <div class="prose">
 <p>Life is the intermingling of souls. But what is soul? Is it the grey cloud in our minds that persists between thought and action? Is it the passions that carry us over leaps of faith and chasms of uncertainty? Or is it something more tangible, more real?</p>
 <details class="readmore">
@@ -16,6 +16,7 @@
 </details>
 </div>
 </section>
+<div class="ornament" aria-hidden="true">· · ·</div>
 <section class="divided"><h1 style="margin-top:0">{{ .Site.Params.bookTitle }}</h1>
 <div class="prose">{{ .Content }}</div>
 {{ with index $chapters 0 }}<p class="btn-row"><a class="btn" href="{{ .RelPermalink }}">Start at Chapter 1</a>
@@ -30,12 +31,14 @@
 {{ end }}
 
 </section>
+<div class="ornament" aria-hidden="true">· · ·</div>
 <section class="divided"><h2>All chapters</h2>
 <ul class="chapter-list">
 {{ range $chapters }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
 </ul>
 
 </section>
+<div class="ornament" aria-hidden="true">· · ·</div>
 <h2 id="follow">Follow along</h2>
 <div class="card">
   <p style="margin-top:0">{{ .Site.Params.newsletterNote }}</p>
