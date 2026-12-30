@@ -8,7 +8,7 @@
 
 {{ with index $chapters (sub (len $chapters) 1) }}
 <h2>Latest chapter</h2>
-<div class="card" style="display:flex;align-items:center;gap:1.1rem">
+<div class="card" style="display:flex;align-items:center;gap:1.1rem;width:fit-content">
   <strong>{{ .Title }}</strong>
   <a class="btn" href="{{ .RelPermalink }}">Read it now</a>
 </div>
