@@ -44,3 +44,6 @@ body.large{font-size:1.2rem}
 
 .panel{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:1.6rem 1.8rem;margin:0 0 1.6rem}
 .panel .card{background:var(--bg)}
+
+.divided{padding:0 0 2.2rem;margin:0 0 2.2rem;border-bottom:1px solid var(--line)}
+.readmore[open] summary{display:none}
