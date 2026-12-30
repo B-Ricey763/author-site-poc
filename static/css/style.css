@@ -38,3 +38,6 @@ body.large{font-size:1.2rem}
 .chapter p{text-indent:1.5em;margin:0 0 .35em}
 .chapter p:first-of-type{text-indent:0}
 .chapter hr.scene + p{text-indent:0}
+
+.readmore summary{cursor:pointer;color:var(--accent);font-size:.98rem;margin:.4rem 0 1rem}
+.readmore summary:hover{text-decoration:underline}
