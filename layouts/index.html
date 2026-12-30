@@ -1,7 +1,22 @@
 {{ define "main" }}
 {{ $chapters := where .Site.RegularPages "Section" "weight-of-vengeance" }}
 {{ $chapters = sort $chapters "Weight" }}
-<h1>{{ .Site.Params.bookTitle }}</h1>
+<section class="divided"><h1 style="font-size:3.2rem">Fountain</h1>
+<div class="prose">
+<p>Life is the intermingling of souls. But what is soul? Is it the grey cloud in our minds that persists between thought and action? Is it the passions that carry us over leaps of faith and chasms of uncertainty? Or is it something more tangible, more real?</p>
+<details class="readmore">
+<summary>Read more</summary>
+<p>What cannot be spoken, what cannot be done, all exist somewhere else. The siln, its soulscape: the heart of man. The Fountain, its Well: the heart of the world. Both mirror each other much farther than the eyes could ever see. The fate of one is tied to the other, for both are powered by the same fuel.</p>
+<p>Siln. It enhances the mind, it strengthens the body. It has created healers, geniuses, and killers alike, offering power freely and without limit, though that power comes with a price. Such is the way of Fountain.</p>
+<p>For two souls, that price must be paid.</p>
+<p>A man, a brittle statue of justice hanging on the knife's edge as he feels the foundation beneath him begin to collapse.</p>
+<p>A woman, too timid for war, too sharp for peace, thrust into a battle she never asked for yet helped start all the same.</p>
+<p>Both ride the currents of fate as they are carried out of their homes and into the chaos of life, a chaos which bears for one target: Linian, the heart of humanity, and its Well, the heart of the world. But that is another story. First one must understand why that chaos came about. That is the way of Fountain.</p>
+<p><a href="#" onclick="this.closest('details').open=false;return false" style="color:var(--accent)">See less</a></p>
+</details>
+</div>
+</section>
+<section class="divided"><h1 style="margin-top:0">{{ .Site.Params.bookTitle }}</h1>
 <div class="prose">{{ .Content }}</div>
 {{ with index $chapters 0 }}<p class="btn-row"><a class="btn" href="{{ .RelPermalink }}">Start at Chapter 1</a>
 <a class="btn secondary" href="{{ with .Site.GetPage "/weight-of-vengeance" }}{{ .RelPermalink }}{{ end }}">All chapters</a></p>{{ end }}
@@ -19,6 +34,7 @@
 {{ range $chapters }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
 </ul>
 
+</section>
 <h2 id="follow">Follow along</h2>
 <div class="card">
   <p style="margin-top:0">{{ .Site.Params.newsletterNote }}</p>
