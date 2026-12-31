@@ -65,3 +65,5 @@ img{max-width:100%;height:auto}
   main{padding-left:1rem;padding-right:1rem}
   main>*{margin-top:2.25rem}
 }
+
+main>h1:first-child,main>h2:first-child,main>p:first-child{margin-top:0}
