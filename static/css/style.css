@@ -54,3 +54,7 @@ body.large{font-size:1.2rem}
 
 main,header,footer{position:relative;z-index:1}
 @media (max-width:1100px){body>div[aria-hidden]{display:none}}
+
+main>*{margin-top:3.5rem}
+main>*:first-child{margin-top:0}
+.divided{border-left:none;padding-left:0}
