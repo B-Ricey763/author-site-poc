@@ -58,3 +58,10 @@ main,header,footer{position:relative;z-index:1}
 main>*{margin-top:3.5rem}
 main>*:first-child{margin-top:0}
 .divided{border-left:none;padding-left:0}
+
+img{max-width:100%;height:auto}
+@media (max-width:640px){
+  header nav{display:flex;flex-wrap:wrap;gap:.4rem 1rem;justify-content:center}
+  main{padding-left:1rem;padding-right:1rem}
+  main>*{margin-top:2.25rem}
+}
