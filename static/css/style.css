@@ -70,3 +70,7 @@ main>h1:first-child,main>h2:first-child,main>p:first-child{margin-top:0}
 
 main>h1:first-child{margin-top:.5rem}
 main>.prose{margin-top:1rem}
+
+@keyframes silnsway{0%{margin-left:-8px}50%{margin-left:8px}100%{margin-left:-8px}}
+.siln-gif{animation:silnsway 16s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.siln-gif{animation:none}}
