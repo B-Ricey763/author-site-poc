@@ -58,3 +58,19 @@ main,header,footer{position:relative;z-index:1}
 main>*{margin-top:3.5rem}
 main>*:first-child{margin-top:0}
 .divided{border-left:none;padding-left:0}
+
+img{max-width:100%;height:auto}
+@media (max-width:640px){
+  header nav{display:flex;flex-wrap:wrap;gap:.4rem 1rem;justify-content:center}
+  main{padding-left:1rem;padding-right:1rem}
+  main>*{margin-top:2.25rem}
+}
+
+main>h1:first-child,main>h2:first-child,main>p:first-child{margin-top:0}
+
+main>h1:first-child{margin-top:.5rem}
+main>.prose{margin-top:1rem}
+
+@keyframes silnfall{from{transform:translateX(-50%) translateY(-60px)}to{transform:translateX(-50%) translateY(60px)}}
+body>div[aria-hidden]>img{animation:silnfall 14s ease-in-out infinite alternate}
+@media (prefers-reduced-motion:reduce){body>div[aria-hidden]>img{animation:none}}
